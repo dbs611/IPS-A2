@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "53do/7UlK+A=",
+  "success": true,
+  "projectFilePath": "/Users/simonthrane/Desktop/code/task2/Calculator.fsproj",
+  "expectedPackageFiles": [
+    "/Users/simonthrane/.nuget/packages/fsharp.core/9.0.100/fsharp.core.9.0.100.nupkg.sha512",
+    "/Users/simonthrane/.nuget/packages/fslexyacc/11.2.0/fslexyacc.11.2.0.nupkg.sha512",
+    "/Users/simonthrane/.nuget/packages/fslexyacc.runtime/11.3.0/fslexyacc.runtime.11.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,30 @@
+fun int mulPos(int x, int y) =
+  if x == 0 then 0
+  else y + mulPos(x-1, y)
+
+fun int mul(int x, int y) =
+  if x < 0 then 0 - mul(0-x, y)
+  else if y < 0 then 0 - mul(x, 0-y)
+  else mulPos(x, y)
+
+fun int readInt(int d) = read(int)
+
+fun int diffAt(int[] arr, int n, int i) =
+  if i == 0 then arr[0] - arr[n-1]
+  else arr[i] - arr[i-1]
+
+fun int square(int x) = mul(x, x)
+
+fun int add(int x, int y) = x + y
+
+fun int main() =
+  let n = read(int) in
+  if n <= 0 then
+    let _ = write("Incorrect Input!") in 0
+  else
+    let arr = map(readInt, iota(n)) in
+    let diffs = map(fn int (int i) => diffAt(arr, n, i), iota(n)) in
+    let squares = map(square, diffs) in
+    let res = reduce(add, 0, squares) in
+    let _ = write(res) in
+    res
